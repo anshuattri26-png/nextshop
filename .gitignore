@@ -1,0 +1,3 @@
+node_modules
+server/nextshop.db*
+dist
